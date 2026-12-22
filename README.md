@@ -171,7 +171,7 @@ The Power BI report contains five pages.
 ### Page 1 --- Executive Overview
 
 Provides a high-level summary of the main business KPIs.
-
+"C:\Users\KARTHI 1\Desktop\spotify dashboard\screenshot\page1.png"
 **Highlights shown in the supplied dashboard:**
 
 -   Total revenue: **44.12bn**

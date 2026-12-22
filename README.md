@@ -172,8 +172,9 @@ The Power BI report contains five pages.
 
 Provides a high-level summary of the main business KPIs.
 
+<img width="1201" height="675" alt="page1" src="https://github.com/user-attachments/assets/7fb9ff20-b557-4874-9733-52c06b1d79ef" />
+
 **Highlights shown in the supplied dashboard:**
-<img width="1201" height="675" alt="page1" src="https://github.com/user-attachments/assets/e56f14af-fc5c-4317-98c8-20035fb719df" />
 
 -   Total revenue: **44.12bn**
 -   Premium subscribers: **877M**
@@ -186,6 +187,8 @@ Provides a high-level summary of the main business KPIs.
 ### Page 2 --- Revenue & Monetization
 
 Explores the revenue streams and their contribution to the business.
+
+<img width="1205" height="676" alt="page2" src="https://github.com/user-attachments/assets/062c198f-d165-4703-9dc5-a632e46894b2" />
 
 **Highlights shown in the supplied dashboard:**
 
@@ -201,6 +204,8 @@ Explores the revenue streams and their contribution to the business.
 
 Focuses on profitability, cash flow, operating expenses and
 balance-sheet indicators.
+
+<img width="1197" height="674" alt="page3" src="https://github.com/user-attachments/assets/8a0ee8c9-1531-4003-93ba-a2007a8faba8" />
 
 **Highlights shown in the supplied dashboard:**
 
@@ -218,6 +223,8 @@ balance-sheet indicators.
 Analyses audience scale and the split between premium and ad-supported
 users.
 
+<img width="1194" height="667" alt="page4" src="https://github.com/user-attachments/assets/11442f9a-f682-4436-bd55-0bfe83666e57" />
+
 **Highlights shown in the supplied dashboard:**
 
 -   Monthly active users: **2.25bn**
@@ -232,6 +239,8 @@ users.
 
 Explores music-chart activity, track performance, artist streams and
 rankings.
+
+<img width="1193" height="672" alt="page5" src="https://github.com/user-attachments/assets/b26627d7-453e-4ecc-bb47-8c22f394635a" />
 
 **Highlights shown in the supplied dashboard:**
 

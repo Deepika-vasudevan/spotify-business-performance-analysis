@@ -1,4 +1,4 @@
-# Spotify Business Performance Analysis Dashboard
+# STREAMSCOPE 360 - Spotify Global Music Intelligence
 
 An end-to-end data analytics and business intelligence project that
 explores Spotify's business performance using **MySQL** and **Microsoft

@@ -12,7 +12,7 @@ chart performance in a five-page interactive dashboard.
 
   Field                       Details
   --------------------------- -------------------------------------------------
-  **Project Name**            Spotify Business Performance Analysis Dashboard
+  **Project Name**            STREAMSCOPE 360 - Spotify Global Music Intelligence
   **Student Code**            AF05361670
   **Student Name**            Deepika V.
   **Training Organization**   Anudip Foundation
@@ -435,7 +435,7 @@ document the required connection setup without publishing secrets.
 **Student Code:** AF05361670\
 **Training Organization:** Anudip Foundation\
 **Course:** Data Business Analysis with AI\
-**Project:** Spotify Business Performance Analysis Dashboard
+**Project:** STREAMSCOPE 360 - Spotify Global Music Intelligence
 
 ------------------------------------------------------------------------
 
